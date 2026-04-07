@@ -6,15 +6,21 @@
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
   <title>Products</title>
-  <meta content="Adhar Engineers is a specialist in offering custom solutions to meet the material handling needs of many sectors. The company has more than three decades of experience in developing and producing material handling equipment and conveyor. The company was established with a deeper commitment to offering customers conveying and handling solutions that are suitable for diverse processes and applications across industries." name="description">
-  <meta content="We provide turnkey solutions from conceptualization to commissioning for almost every industry, including automotive, ceramics, chemicals and fertilisers, drugs and pharmaceuticals, electronics, food and agriculture, footwear, general engineering, paper, power, steel, sugar, textiles, etc" name="keywords">
+  <meta
+    content="Demo Engineering Co. is a specialist in offering custom solutions to meet the material handling needs of many sectors. The company has more than three decades of experience in developing and producing material handling equipment and conveyor. The company was established with a deeper commitment to offering customers conveying and handling solutions that are suitable for diverse processes and applications across industries."
+    name="description">
+  <meta
+    content="We provide turnkey solutions from conceptualization to commissioning for almost every industry, including automotive, ceramics, chemicals and fertilisers, drugs and pharmaceuticals, electronics, food and agriculture, footwear, general engineering, paper, power, steel, sugar, textiles, etc"
+    name="keywords">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/demo_logo.png" rel="icon">
+  <link href="assets/img/demo_logo.png" rel="apple-touch-icon">
 
   <!-- Google Fonts -->
-  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+    rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/animate.css/animate.min.css" rel="stylesheet">
@@ -35,254 +41,352 @@
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
+  <!-- Tailwind CSS & Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0f172a',
+            secondary: '#3b82f6',
+            accent: '#38bdf8'
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
 </head>
 
 <body>
 
   <!-- ======= Header ======= -->
-  <header id="header" class="fixed-top d-flex align-items-center">
-    <!-- <div class="container d-lg-block position-absolute top-0 end-0">
-      <P class="sm mt-0 mb-2 text-bg-warning  ">+91 123 123 1234  adharengineers2022@gmail.com</p>
-    </div> -->
+  <header id="header"
+    class="fixed-top d-flex align-items-center backdrop-blur-md bg-white/90 border-b border-gray-100 shadow-sm transition-all duration-300 py-3">
     <div class="container d-flex align-items-center justify-content-between">
 
-      <div class="logo">
-        <a href="index.html"><img src="assets/img/logo1.png" alt="" class="img-fluid"></a>
-        <h1 class="d-inline"><a href="index.html">ADHAR ENGINEERS</a></h1>
-        
+      <div class="logo d-flex align-items-center gap-3">
+        <a href="index.html"><img src="assets/img/demo_logo.png" alt="Demo Engineering Logo"
+            class="img-fluid h-12 hover:scale-105 transition-transform duration-300"></a>
+        <h1 class="d-inline text-2xl font-bold tracking-tight"><a href="index.html"
+            class="bg-clip-text text-transparent bg-gradient-to-r from-blue-800 to-blue-500">DEMO ENGINEERING</a></h1>
       </div>
-      <a class="brochure" target="_blank" href="assets/pdf/Adhar engineering Catalog (A).pdf"> brochure</a>
-      <a class="brochure" target="_blank" href="">+91 987 135 9031</a>
-      <nav id="navbar" class="navbar">
 
-        <ul>
-          <li><a class="nav-link scrollto " href="./index.html">Home</a></li>
-          <li><a class="nav-link scrollto" href="./index.html#about">About</a></li>
-          <li><a class="nav-link scrollto active" href="./Products.html">Products</a></li>
-          <li><a class="nav-link scrollto" href="index.html#team">Team</a></li>
-          <li><a class="nav-link scrollto" href="index.html#contact">Contact</a></li>
+      <div class="d-none d-lg-flex align-items-center gap-4">
+        <a class="px-5 py-2 rounded-full font-medium transition-all duration-300 hover:-translate-y-1 hover:shadow-lg bg-gradient-to-r from-blue-600 to-cyan-500 text-white text-sm"
+          href="#">Company Profile</a>
+        <a class="px-5 py-2 rounded-full font-medium transition-all duration-300 hover:-translate-y-1 hover:shadow-lg bg-white border border-blue-100 text-blue-700 text-sm shadow-sm"
+          target="_blank" href="tel:8700009406">+91 8700009406</a>
+      </div>
+
+      <nav id="navbar" class="navbar ml-auto lg:ml-0">
+        <ul class="d-flex align-items-center gap-6 font-medium text-slate-700">
+          <li><a class="nav-link scrollto hover:text-blue-600 transition-colors" href="index.html">Home</a></li>
+          <li><a class="nav-link scrollto hover:text-blue-600 transition-colors" href="index.html#about">About</a></li>
+          <li><a class="nav-link scrollto active text-blue-600 font-bold" href="Products.html">Products</a></li>
+          <li><a class="nav-link scrollto hover:text-blue-600 transition-colors" href="index.html#team">Team</a></li>
+          <li><a class="nav-link scrollto hover:text-blue-600 transition-colors" href="index.html#contact">Contact</a></li>
         </ul>
-        <i class="bi bi-list mobile-nav-toggle"></i>
-      </nav><!-- .navbar -->
+        <i class="bi bi-list mobile-nav-toggle text-2xl text-slate-800 cursor-pointer pl-4"></i>
+      </nav>
 
     </div>
   </header><!-- End Header -->
 
-  <main id="main" class="mt-5">
-    <section id="services" class="portfolio mt-5">
+  <main id="main" class="pt-20">
+    <section id="portfolio" class="portfolio py-24 bg-slate-50/50">
       <div class="container">
 
-        <div class="section-title" data-aos="zoom-out">
-          <h2>Our Product</h2>
-          <p>Product</p>
+        <div class="text-center mb-12" data-aos="zoom-out">
+          <h2 class="text-sm font-bold tracking-[0.2em] text-blue-600 uppercase mb-3 drop-shadow-sm">Products</h2>
+          <p class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Our Full Inventory</p>
         </div>
-<!-- Start Product Section -->
-        <ul id="portfolio-flters" class="d-flex justify-content-end" data-aos="fade-up">
-          <li data-filter="*" class="filter-active">All</li>
-          <li data-filter=".filter-Roller-Conveyor">Roller Conveyor</li>
-          <li data-filter=".filter-Chain-Conveyor">Chain Conveyor</li>
-          <li data-filter=".filter-Belt-Conveyor"> Belt Conveyor</li>
-          <li data-filter=".filter-Bucket-Elevator">Bucket Elevator</li>
+        <!-- Start Product Section -->
+        <ul id="portfolio-flters" class="d-flex justify-content-center gap-2 md:gap-4 flex-wrap mb-12" data-aos="fade-up">
+          <li data-filter="*" class="filter-active px-5 py-2.5 rounded-full cursor-pointer transition-all duration-300 bg-white border border-slate-200 text-slate-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 hover:-translate-y-1 hover:shadow-md font-medium shadow-sm">All</li>
+          <li data-filter=".filter-Roller-Conveyor" class="px-5 py-2.5 rounded-full cursor-pointer transition-all duration-300 bg-white border border-slate-200 text-slate-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 hover:-translate-y-1 hover:shadow-md font-medium shadow-sm">Roller Conveyor</li>
+          <li data-filter=".filter-Chain-Conveyor" class="px-5 py-2.5 rounded-full cursor-pointer transition-all duration-300 bg-white border border-slate-200 text-slate-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 hover:-translate-y-1 hover:shadow-md font-medium shadow-sm">Chain Conveyor</li>
+          <li data-filter=".filter-Belt-Conveyor" class="px-5 py-2.5 rounded-full cursor-pointer transition-all duration-300 bg-white border border-slate-200 text-slate-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 hover:-translate-y-1 hover:shadow-md font-medium shadow-sm">Belt Conveyor</li>
+          <li data-filter=".filter-Bucket-Elevator" class="px-5 py-2.5 rounded-full cursor-pointer transition-all duration-300 bg-white border border-slate-200 text-slate-600 hover:bg-blue-600 hover:text-white hover:border-blue-600 hover:-translate-y-1 hover:shadow-md font-medium shadow-sm">Bucket Elevator</li>
         </ul>
 
         <div class="row portfolio-container" data-aos="fade-up">
 
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Roller-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Roller Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Roller-Conveyor 1</h4>
-              <p>Roller-Conveyor</p>
-              <a href="assets/img/Product/Roller Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Roller-Conveyor 1"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Roller-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Roller Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Roller Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Roller-Conveyor 1"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Roller-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Roller-Conveyor 1</h4>
+              </div>
             </div>
           </div>
 
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Chain-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Chain Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Chain-Conveyor 3</h4>
-              <p>Chain-Conveyor</p>
-              <a href="assets/img/Product/Chain Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Chain-Conveyor 3"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Chain-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Chain Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Chain Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Chain-Conveyor 3"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Chain-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Chain-Conveyor 3</h4>
+              </div>
             </div>
           </div>
 
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Roller-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Inclined Conveyor With Roller Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Inclined Conveyor With Roller Conveyor</h4>
-              <p>Roller-Conveyor</p>
-              <a href="assets/img/Product/Inclined Conveyor With Roller Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Roller-Conveyor 3"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Roller-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Inclined Conveyor With Roller Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Inclined Conveyor With Roller Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Inclined Conveyor With Roller Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Roller-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Inclined Conveyor With Roller Conveyor</h4>
+              </div>
             </div>
           </div>
-          
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Belt Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Belt-Conveyor 2</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Belt Conveyor.jpg" data-gallery="portfolioGallery"
-              class="portfolio-lightbox preview-link" title="Belt-Conveyor 2"><i class="bx bx-plus"></i></a>
-              
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Belt Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Belt Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Belt-Conveyor 2"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Belt-Conveyor 2</h4>
+              </div>
             </div>
           </div>
-          
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Roller-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Flaxible Roller conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Flaxible Roller conveyor</h4>
-              <p>Roller-Conveyor</p>
-              <a href="assets/img/Product/Flaxible Roller conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Roller-Conveyor 2"><i class="bx bx-plus"></i></a>
-              
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Roller-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Flaxible Roller conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Flaxible Roller conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Flaxible Roller conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Roller-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Flaxible Roller conveyor</h4>
+              </div>
             </div>
           </div>
-          
-          
-          
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Bucket-Elevator">
-            <div class="portfolio-img"><img src="assets/img/Product/Bucket Elevator.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Bucket Elevator</h4>
-              <p>Bucket Elevator</p>
-              <a href="assets/img/Product/Bucket Elevator.jpg" data-gallery="portfolioGallery"
-              class="portfolio-lightbox preview-link" title="Bucket Elevator"><i class="bx bx-plus"></i></a>
-              
+
+
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Bucket-Elevator mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Bucket Elevator.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Bucket Elevator.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Bucket Elevator"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Bucket Elevator</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Bucket Elevator</h4>
+              </div>
             </div>
           </div>
-          
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Moduler Belt Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Moduler Belt Conveyor</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Moduler Belt Conveyor.jpg" data-gallery="portfolioGallery"
-              class="portfolio-lightbox preview-link" title="Chain-Conveyor 3"><i class="bx bx-plus"></i></a>
-              
+
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Moduler Belt Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Moduler Belt Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Moduler Belt Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Moduler Belt Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Roller-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Double Boom Stacker.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Double Boom Stacker</h4>
-              <p>Roller Conveyor</p>
-              <a href="assets/img/Product/Double Boom Stacker.jpg" data-gallery="portfolioGallery"
-              class="portfolio-lightbox preview-link" title="Double Boom Stacker"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Roller-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Double Boom Stacker.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Double Boom Stacker.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Double Boom Stacker"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Roller Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Double Boom Stacker</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Chain-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Vertical Chain Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Vertical Chain Conveyor</h4>
-              <p>Chain-Conveyor</p>
-              <a href="assets/img/Product/Vertical Chain Conveyor.jpg" data-gallery="portfolioGallery"
-              class="portfolio-lightbox preview-link" title="Chain-Conveyor 2"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Chain-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Vertical Chain Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Vertical Chain Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Vertical Chain Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Chain-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Vertical Chain Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Flat Belt Conveyor1.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Flat Belt Conveyor 2</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery"
-              class="portfolio-lightbox preview-link" title="Belt-Conveyor 3"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Flat Belt Conveyor1.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Flat Belt Conveyor 2"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Flat Belt Conveyor 2</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Flat Belt Conveyor .jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Flat Belt Conveyor</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Flat Belt Conveyor .jpg" data-gallery="portfolioGallery"
-              class="portfolio-lightbox preview-link" title="Belt-Conveyor 1"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Flat Belt Conveyor .jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Flat Belt Conveyor .jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Flat Belt Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Flat Belt Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Roller-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Inclined Conveyor With Powerised Roller.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Inclined Conveyor With Powerised </h4>
-              <p>Roller conveyor</p>
-              <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Belt-Conveyor 3"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Roller-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Inclined Conveyor With Powerised Roller.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Inclined Conveyor With Powerised"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Roller conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Inclined Conveyor With Powerised</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Flat Belt Conveyor1.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Flat Belt Conveyor 2</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Belt-Conveyor 3"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Flat Belt Conveyor1.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Flat Belt Conveyor 2"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Flat Belt Conveyor 2</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Portable Inclined Belt Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Portable Inclined Belt Conveyor</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Portable Inclined Belt Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Portable Inclined Belt Conveyor"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Portable Inclined Belt Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Portable Inclined Belt Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Portable Inclined Belt Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Portable Inclined Belt Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Slat Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Slat Conveyor</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Slat Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Slat Conveyor"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Slat Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Slat Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Slat Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Slat Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Chain-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Spiral Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Spiral Conveyor</h4>
-              <p>Chain-Conveyor</p>
-              <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Spiral Conveyor"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Chain-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Spiral Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Flat Belt Conveyor1.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Spiral Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Chain-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Spiral Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Belt-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Stacker Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Stacker Conveyor</h4>
-              <p>Belt-Conveyor</p>
-              <a href="assets/img/Product/Stacker Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Stacker Conveyor"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Belt-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Stacker Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Stacker Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Stacker Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Belt-Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Stacker Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Roller-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Truck Loader, Unloader Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Truck Loader, Unloader Conveyor</h4>
-              <p>Roller Conveyor</p>
-              <a href="assets/img/Product/Truck Loader, Unloader Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="Belt-Conveyor 3"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Roller-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Truck Loader, Unloader Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Truck Loader, Unloader Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Truck Loader, Unloader Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Roller Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Truck Loader, Unloader Conveyor</h4>
+              </div>
             </div>
           </div>
-          <div class="col-lg-3 col-md-3 portfolio-item filter-Chain-Conveyor">
-            <div class="portfolio-img"><img src="assets/img/Product/Wire Mesh Conveyor.jpg" class="img-fluid" alt=""></div>
-            <div class="portfolio-info">
-              <h4>Wire Mesh Conveyor</h4>
-              <p>Chain Conveyor</p>
-              <a href="assets/img/Product/Wire Mesh Conveyor.jpg" data-gallery="portfolioGallery"
-                class="portfolio-lightbox preview-link" title="wire Mesh conveyor"><i class="bx bx-plus"></i></a>
-              
+          <div class="col-lg-4 col-md-6 portfolio-item filter-Chain-Conveyor mb-6">
+            <div class="portfolio-wrap bg-white rounded-3xl overflow-hidden shadow-[0_10px_30px_rgba(0,0,0,0.04)] hover:shadow-[0_20px_50px_rgba(59,130,246,0.15)] transition-all duration-500 group border border-slate-100 h-full">
+              <div class="portfolio-img relative overflow-hidden aspect-[4/3]">
+                <img src="assets/img/Product/Wire Mesh Conveyor.jpg" class="img-fluid w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" alt="">
+                <div class="portfolio-links absolute inset-0 bg-gradient-to-t from-blue-900/80 via-blue-900/20 to-transparent flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                  <a href="assets/img/Product/Wire Mesh Conveyor.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox w-12 h-12 bg-white/20 backdrop-blur-md rounded-full flex items-center justify-center text-white text-2xl mx-2 hover:bg-blue-600 transition-all duration-300" title="Wire Mesh Conveyor"><i class="bx bx-plus"></i></a>
+                </div>
+              </div>
+              <div class="portfolio-info p-6">
+                <p class="text-xs text-blue-600 font-bold uppercase tracking-[0.15em] mb-2">Chain Conveyor</p>
+                <h4 class="text-xl font-bold text-slate-800 group-hover:text-blue-600 transition-colors">Wire Mesh Conveyor</h4>
+              </div>
             </div>
           </div>
 
@@ -293,28 +397,28 @@
   </main><!-- End #main -->
 
   <!-- ======= Footer ======= -->
-  <footer id="footer">
-    <div class="container">
-      <a href="index.html"><img src="assets/img/logo1.png" alt="" class="img-fluid rounded" style="width:200px;"></a>
-      <p>Adhar Engineers is a specialist in offering custom solutions to meet the material handling needs of many sectors. The company has more than three decades of experience in developing and producing material handling equipment and conveyor.</p>
-      <div class="social-links">
-        <a href="#" class="twitter"><i class="bx bxl-twitter"></i></a>
-        <a href="#" class="facebook"><i class="bx bxl-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bx bxl-instagram"></i></a>
-        <a href="#" class="google-plus"><i class="bx bxl-skype"></i></a>
-        <a href="#" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+  <footer id="footer" class="bg-slate-900 border-t border-slate-800 pt-16 pb-8">
+    <div class="container text-center">
+      <div class="flex justify-center mb-6">
+        <a href="index.html"><img src="assets/img/demo_logo.png" alt="" class="img-fluid rounded hover:scale-105 transition-transform duration-300" style="width:220px;"></a>
       </div>
-      <div class="copyright">
-        &copy; Copyright <strong><span>ADHAR ENGINEERS</span></strong>. All Rights Reserved
+      <p class="text-slate-400 max-w-3xl mx-auto leading-relaxed mb-8">Demo Engineering Co. is a specialist in offering custom solutions to meet the material handling needs of many sectors. The company has more than three decades of experience in developing and producing material handling equipment and conveyor.</p>
+      
+      <div class="social-links flex justify-center gap-4 mb-8">
+        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-blue-600 hover:text-white transition-all transform hover:-translate-y-1"><i class="bx bxl-twitter"></i></a>
+        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-blue-600 hover:text-white transition-all transform hover:-translate-y-1"><i class="bx bxl-facebook"></i></a>
+        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-blue-600 hover:text-white transition-all transform hover:-translate-y-1"><i class="bx bxl-instagram"></i></a>
+        <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-blue-600 hover:text-white transition-all transform hover:-translate-y-1"><i class="bx bxl-linkedin"></i></a>
       </div>
-      <div class="credits">
-        Designed by <a href="https://adharengineers.com/">ApsMatrix</a>
+      
+      <div class="text-slate-500 text-sm">
+        &copy; Copyright <strong class="text-slate-300">DEMO ENGINEERING</strong>. All Rights Reserved
       </div>
     </div>
-
   </footer><!-- End Footer -->
 
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/aos/aos.js"></script>
