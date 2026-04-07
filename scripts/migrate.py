@@ -33,10 +33,10 @@ new_header = """<!-- ======= Header ======= -->
     <div class="container d-flex align-items-center justify-content-between">
 
       <div class="logo d-flex align-items-center gap-3">
-        <a href="index.html"><img src="assets/img/demo_logo.png" alt="Demo Engineering Logo"
+        <a href="index.html"><img src="assets/img/demo_logo.png" alt="Adhar Engineers Co Logo"
             class="img-fluid h-12 hover:scale-105 transition-transform duration-300"></a>
         <h1 class="d-inline text-2xl font-bold tracking-tight"><a href="index.html"
-            class="bg-clip-text text-transparent bg-gradient-to-r from-blue-800 to-blue-500">DEMO ENGINEERING</a></h1>
+            class="bg-clip-text text-transparent bg-gradient-to-r from-blue-800 to-blue-500">Adhar Engineers Co</a></h1>
       </div>
 
       <div class="d-none d-lg-flex align-items-center gap-4">
@@ -69,7 +69,7 @@ new_footer = """<!-- ======= Footer ======= -->
       <div class="flex justify-center mb-6">
         <a href="index.html"><img src="assets/img/demo_logo.png" alt="" class="img-fluid rounded hover:scale-105 transition-transform duration-300" style="width:220px;"></a>
       </div>
-      <p class="text-slate-400 max-w-3xl mx-auto leading-relaxed mb-8">Demo Engineering Co. is a specialist in offering custom solutions to meet the material handling needs of many sectors. The company has more than three decades of experience in developing and producing material handling equipment and conveyor.</p>
+      <p class="text-slate-400 max-w-3xl mx-auto leading-relaxed mb-8">Adhar Engineers Co Co. is a specialist in offering custom solutions to meet the material handling needs of many sectors. The company has more than three decades of experience in developing and producing material handling equipment and conveyor.</p>
       
       <div class="social-links flex justify-center gap-4 mb-8">
         <a href="#" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-blue-600 hover:text-white transition-all transform hover:-translate-y-1"><i class="bx bxl-twitter"></i></a>
@@ -79,7 +79,7 @@ new_footer = """<!-- ======= Footer ======= -->
       </div>
       
       <div class="text-slate-500 text-sm">
-        &copy; Copyright <strong class="text-slate-300">DEMO ENGINEERING</strong>. All Rights Reserved
+        &copy; Copyright <strong class="text-slate-300">Adhar Engineers Co</strong>. All Rights Reserved
       </div>
     </div>
   </footer><!-- End Footer -->"""

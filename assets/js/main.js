@@ -515,6 +515,6 @@
   /**
    * Addon: Dynamic Greeting in Console
    */
-  console.log("%c 🚀 Welcome to Demo Engineering! ", "background: #0f172a; color: #38bdf8; font-size: 20px; font-weight: bold; padding: 10px; border-radius: 5px;");
+  console.log("%c 🚀 Welcome to Adhar Engineers! ", "background: #0f172a; color: #38bdf8; font-size: 20px; font-weight: bold; padding: 10px; border-radius: 5px;");
 
 })()

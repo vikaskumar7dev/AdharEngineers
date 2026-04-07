@@ -1,3 +1,3 @@
-# Demo Engineering
+# Adhar Engineers Co
 
-Demo Engineering - Landing Page and Product Showcase
+Adhar Engineers Co - Landing Page and Product Showcase
